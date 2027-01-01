@@ -1,9 +1,5 @@
 #!/usr/bin/python3
 """Returns to-do list information for a given employee ID."""
-import utils.clients
-import utils.http_session
-import utils.transport
-import utils.session
 import requests
 import sys
 
